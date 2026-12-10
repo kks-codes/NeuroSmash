@@ -103,7 +103,9 @@ with tab_angles:
 with tab_contacts:
     data, err = api_get(f"/clips/{clip}/contacts")
     if err:
-        st.info(f"No ball contacts for {clip} (no ball tracking run on this clip).")
+        st.info(f"No ball contacts for {clip}. Ball tracking either wasn't run on this clip "
+                "or wasn't reliable (smash1 has many shuttles on court, which confuses TrackNet), "
+                "so hits come from wrist speed instead.")
     else:
         st.dataframe(pd.DataFrame(data), use_container_width=True)
 
