@@ -1,0 +1,13 @@
+venv/
+venv-app/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw_videos/
+*.mov
+*.mp4
+*.MOV
+data/*_landmarks.csv
+data/*_world.csv
+compute_angles_old.py
+.env

@@ -1,0 +1,4 @@
+crop_frame,time_s,hitter,right_elbow,right_shoulder,right_knee,right_arm_reliable
+141,2.35,near,157.6,126.3,172.6,True
+176,2.94,far,,,,
+230,3.84,near,98.3,42.7,132.6,False

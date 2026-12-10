@@ -1,0 +1,137 @@
+{
+  "clip": "myclip1",
+  "n_hits": 10,
+  "floor_deg": 15.0,
+  "per_hit": [
+    {
+      "hit_frame": 73,
+      "elbow_mean": 138.8,
+      "elbow_min": 134.2,
+      "elbow_max": 146.3,
+      "shoulder_peak": 106.7,
+      "knee_mean": 159.8
+    },
+    {
+      "hit_frame": 135,
+      "elbow_mean": 132.0,
+      "elbow_min": 123.2,
+      "elbow_max": 144.8,
+      "shoulder_peak": 98.1,
+      "knee_mean": 157.2
+    },
+    {
+      "hit_frame": 188,
+      "elbow_mean": 151.5,
+      "elbow_min": 143.1,
+      "elbow_max": 160.2,
+      "shoulder_peak": 143.8,
+      "knee_mean": 155.9
+    },
+    {
+      "hit_frame": 247,
+      "elbow_mean": 139.8,
+      "elbow_min": 131.8,
+      "elbow_max": 145.2,
+      "shoulder_peak": 96.6,
+      "knee_mean": 146.0
+    },
+    {
+      "hit_frame": 308,
+      "elbow_mean": 138.5,
+      "elbow_min": 132.3,
+      "elbow_max": 146.0,
+      "shoulder_peak": 89.8,
+      "knee_mean": 155.9
+    },
+    {
+      "hit_frame": 365,
+      "elbow_mean": 133.1,
+      "elbow_min": 112.9,
+      "elbow_max": 147.7,
+      "shoulder_peak": 124.3,
+      "knee_mean": 158.0
+    },
+    {
+      "hit_frame": 425,
+      "elbow_mean": 124.7,
+      "elbow_min": 112.1,
+      "elbow_max": 132.5,
+      "shoulder_peak": 97.1,
+      "knee_mean": 166.1
+    },
+    {
+      "hit_frame": 535,
+      "elbow_mean": 131.8,
+      "elbow_min": 118.9,
+      "elbow_max": 143.3,
+      "shoulder_peak": 95.5,
+      "knee_mean": 147.0
+    },
+    {
+      "hit_frame": 587,
+      "elbow_mean": 144.6,
+      "elbow_min": 125.1,
+      "elbow_max": 159.1,
+      "shoulder_peak": 102.9,
+      "knee_mean": 157.0
+    },
+    {
+      "hit_frame": 634,
+      "elbow_mean": 150.4,
+      "elbow_min": 139.1,
+      "elbow_max": 160.2,
+      "shoulder_peak": 127.9,
+      "knee_mean": 157.5
+    }
+  ],
+  "flags": [
+    {
+      "hit": 188,
+      "column": "elbow_min",
+      "diff_deg": 18.0,
+      "direction": "higher",
+      "value": 143.1,
+      "baseline": 125.1
+    },
+    {
+      "hit": 188,
+      "column": "shoulder_peak",
+      "diff_deg": 45.7,
+      "direction": "higher",
+      "value": 143.8,
+      "baseline": 98.1
+    },
+    {
+      "hit": 365,
+      "column": "elbow_min",
+      "diff_deg": -18.9,
+      "direction": "lower",
+      "value": 112.9,
+      "baseline": 131.8
+    },
+    {
+      "hit": 365,
+      "column": "shoulder_peak",
+      "diff_deg": 26.2,
+      "direction": "higher",
+      "value": 124.3,
+      "baseline": 98.1
+    },
+    {
+      "hit": 425,
+      "column": "elbow_min",
+      "diff_deg": -19.7,
+      "direction": "lower",
+      "value": 112.1,
+      "baseline": 131.8
+    },
+    {
+      "hit": 634,
+      "column": "shoulder_peak",
+      "diff_deg": 29.8,
+      "direction": "higher",
+      "value": 127.9,
+      "baseline": 98.1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clip": "smash1",
+  "n_hits": 3,
+  "floor_deg": 15.0,
+  "per_hit": [
+    {
+      "hit_frame": 61,
+      "elbow_mean": 156.1,
+      "elbow_min": 149.4,
+      "elbow_max": 166.1,
+      "shoulder_peak": 152.6,
+      "knee_mean": 139.5
+    },
+    {
+      "hit_frame": 197,
+      "elbow_mean": 147.5,
+      "elbow_min": 137.6,
+      "elbow_max": 157.1,
+      "shoulder_peak": 139.1,
+      "knee_mean": 129.1
+    },
+    {
+      "hit_frame": 258,
+      "elbow_mean": 145.1,
+      "elbow_min": 136.4,
+      "elbow_max": 151.0,
+      "shoulder_peak": 148.3,
+      "knee_mean": 138.9
+    }
+  ],
+  "flags": []
+}
